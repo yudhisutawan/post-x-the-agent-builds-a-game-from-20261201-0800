@@ -1,0 +1,4 @@
+*.mp4
+frames/
+out/
+render_video.py
